@@ -4,6 +4,7 @@
 * [General Tips](https://github.com/openefsa/catalogue-browser/wiki/General-Tips)
 * [Installation](https://github.com/openefsa/catalogue-browser/wiki/Installation)
   * [External users](https://github.com/openefsa/catalogue-browser/wiki/External-Users)
+    * [Update of CB installer to 1.2.10](https://github.com/openefsa/catalogue-browser/wiki/Update-of-CB-installer-to-1210)
   * [Internal users](https://github.com/openefsa/catalogue-browser/wiki/Internal-Users)
 * [First Configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration)
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/Proxy-Configuration)
