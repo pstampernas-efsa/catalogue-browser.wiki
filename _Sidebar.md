@@ -1,5 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-* [Home](https://github.com/openefsa/catalogue-browser/wiki)
+* [Home](/openefsa/catalogue-browser/wiki)
 * [Requirements](Requirements)
 * [General Tips](General-Tips)
 * [Installation](Installation)

@@ -9,8 +9,8 @@ will be stored here (_C:\\EFSA_)
 Download the appropriate Catalogue Browser zip file
 for your operating system
  (check [**here**](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64))
-  * [**32-bit Operating system**](https://github.com/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-32bit.zip)
-  * [**64-bit Operating system**](https://github.com/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-64bit.zip)
+  * [**32-bit Operating system**](/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-32bit.zip)
+  * [**64-bit Operating system**](/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-64bit.zip)
 * **Java SE Runtime Environment**:
 Required only for the [External Users](External-Users).
 * **File extraction program**:

@@ -30,8 +30,8 @@ already locally stored in the tool.
 
 ### Tool update for current users of v1.2.9
   - Download the latest zip file, depending on whether you are using the 32-bit or 64-bit version (see [instructions](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) if you are unsure):
-    - **[32-bit](https://github.com/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-32bit.zip)**
-    - **[64-bit](https://github.com/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-64bit.zip)**
+    - **[32-bit](/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-32bit.zip)**
+    - **[64-bit](/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-64bit.zip)**
   - Extract the contents of the zip file
   - Find the folder where the Catalogue Browser tool is currently installed (see [instructions](#find-your-Catalogue-Browser-installation-folder) below if you don’t know how) and in this folder:
     - Delete the `CatalogueBrowser.exe` file
