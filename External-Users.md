@@ -12,8 +12,7 @@ If you are an **external EFSA's user** follow the steps listed below for install
 
    _Note that it is possible to rename the subfolder but it must not contain spaces as they may cause general application malfunctions._
 
-4. The subfolder folder shall contains the following:
-
+4. The subfolder folder shall contain the following:
    * the _**config**_ folder,
    * the _**jre_version_number**_ (_**jre_version_number_x86**_ if you installed the 32-bit version) folder,
    * the file named _**CatalogueBrowser.exe**_.
