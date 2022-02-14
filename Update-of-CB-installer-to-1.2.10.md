@@ -54,9 +54,7 @@ go to the shortcut you use to launch the tool
     <img src="images/CB Properties-Marked.png" alt="Catalogue Browser Properties"/>
   </p>
   - This will directly open the folder of your Catalogue Browser installation
-  <p>
-    <img src="images/CB_Folder_64-bit.png" alt="Catalogue Browser Folder 64-bit"/>
-  </p>
+  ![Catalogue Browser Folder 64-bit](images/CB_Folder_64-bit.png)
 
 ### Find the correct Catalogue Browser version (32-bit or 64-bit)
 If you are unsure if you have installed
@@ -66,13 +64,9 @@ where the Catalogue Browser tool is installed (instructions above)
 and locate the folder
 that starts with the letters “jre”.
   - If the folder's name ends in “x86”, you are using the **32-bit** version
-  <p>
-    <img src="images/CB_Folder_32-bit_Marked.png" alt="Catalogue Browser Folder 32-bit"/>
-  </p>
+  ![Catalogue Browser Folder 32-bit](images/CB_Folder_32-bit_Marked.png)
   - Otherwise, you are using the **64-bit** version
-  <p>
-    <img src="images/CB_Folder_64-bit_Marked.png" alt="Catalogue Browser Folder 64-bit"/>
-  </p>
+  ![Catalogue Browser Folder 64-bit](images/CB_Folder_64-bit_Marked.png)
 
 Once you have retrieved
 the information regarding
