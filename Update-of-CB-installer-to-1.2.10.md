@@ -1,3 +1,5 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
 ## Manual Actions
 EFSA has released a new installer for the Catalogue Browser
 due to [security issues](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-44832)
