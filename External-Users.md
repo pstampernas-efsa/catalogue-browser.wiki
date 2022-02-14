@@ -14,11 +14,8 @@ If you are an **external EFSA's user** follow the steps listed below for install
 
 4. The subfolder folder shall contain the following:
    * the _**config**_ folder,
-   * the _**jre_version_number**_ (_**jre_version_number_x86**_ if you installed the 32-bit version) folder,
    * the file named _**CatalogueBrowser.exe**_.
-
-   ![](images/installer.jpg)
-
+   ![](images/efsa-catalogues-browser-installer-win-64bit_folder-contents.png)
 5. **Java SE Runtime Environment**:
    Download the appropriate Java SE Runtime Environment 8u221 (JRE)
    based on your operating system (32-bit or 64bit).
