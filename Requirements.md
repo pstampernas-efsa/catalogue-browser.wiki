@@ -12,7 +12,7 @@ for your operating system
   * [**32-bit Operating system**](https://github.com/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-32bit.zip)
   * [**64-bit Operating system**](https://github.com/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-64bit.zip)
 * **Java SE Runtime Environment**:
-Required only for the [External Users](External-Users.md).
+Required only for the [External Users](External-Users).
 * **File extraction program**:
 Required to extract the content of
 the Catalogue browser software,

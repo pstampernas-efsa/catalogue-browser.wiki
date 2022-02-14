@@ -83,7 +83,7 @@ If you are an **external EFSA's user** follow the steps listed below for install
 
    ![](images/fullView.jpg)
 
-   If the main page has been opened withouth receiving any error, then continue the guide with the [first software configuration](First-Configuration.md).
+   If the main page has been opened withouth receiving any error, then continue the guide with the [first software configuration](First-Configuration).
 
 7. If the following error message appears after launching the application then you do not have
 admin rights on your computer. In this case, try to install the software in another drive (if available) or refer to the Information Technology (IT) colleagues of your organisation.
