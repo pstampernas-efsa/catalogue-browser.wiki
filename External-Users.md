@@ -6,7 +6,7 @@ If you are an **external EFSA's user** follow the steps listed below for install
 
    ![](images/install1.png)
 
-2. Download from the [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements) section the installer.
+2. Download from the [Requirements](Requirements) section the installer.
 
 3. Extract the content of the downloaded zip file into the folder created previously (_C:\EFSA_). After the extraction a subfolder named _EFSA-catalogues-browser-installer-win-64_ (or _EFSA-catalogues-browser-installer-win-32_ if downloaded the 32bit version) is created.
 
