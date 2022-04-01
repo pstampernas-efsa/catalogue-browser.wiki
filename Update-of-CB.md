@@ -23,7 +23,6 @@ already locally stored in the tool.
 
 ### Tool update
   1. Find the folder where the Catalogue Browser tool is currently installed (see [instructions](#find-your-Catalogue-Browser-installation-folder) below if you don’t know how) and in this folder:
-
     * Delete the `CatalogueBrowser.exe` file
     * Delete the `jre1.8.0_221` or `jre1.8.0_221_x86` folder
     * Copy and paste the `CatalogueBrowser.exe` file from the folder you unzipped
