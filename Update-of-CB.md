@@ -45,25 +45,25 @@ already locally stored in the tool.
       * **32-bit** `jre-8u221-windows-i586.tar.gz`
       * **64-bit** `jre-8u221-windows-x64.tar.gz`
 
-  * Accept the license agreement
+     * Accept the license agreement
    ![Oracle JRE 8u221 download - Licenese Agreement](images/oracle-jre-8u221-download-license-lightbox_Marked.png)
-  * If the webpage prompts you to enter your credentials, do so.
+     * If the webpage prompts you to enter your credentials, do so.
    The download should start, afterwards, automatically.
-  * Copy the file
+     * Copy the file
    from the folder where you downloaded it,
    into your EFSA Catalogue Browser folder.
    ![JRE compressed file in CB folder](images/efsa-catalogue-browser-installer-win-64bit-jre-tar-gz_Marked.png)
-  * Using a file extraction program (WinRAR, 7zip, etc.),
-  * Extract the contents of the file you downloaded
-       * `jre-8u221-windows-i586.tar.gz` or
-       * `jre-8u221-windows-x64.tar.gz`
+     * Using a file extraction program (WinRAR, 7zip, etc.),
+     * Extract the contents of the file you downloaded
+      * `jre-8u221-windows-i586.tar.gz` or
+      * `jre-8u221-windows-x64.tar.gz`
      ![Extract tar.gz to folder](images/efsa-catalogue-browser-installer-win-64bit-jre-tar-gz-extract-here.png)
-   * The extraction process will create a `.tar` file, then use the extraction program again on the `.tar` file
+     * The extraction process will create a `.tar` file, then use the extraction program again on the `.tar` file
      and extract its contents
      ![Extract tar to folder](images/efsa-catalogue-browser-installer-win-64bit-jre-tar-extract-here.png)
-   * This will generate a folder named `jre1.8.0_221`
+     * This will generate a folder named `jre1.8.0_221`
        ![JRE 64-bit folder](images/efsa-catalogue-browser-installer-win-64bit-jre.png)
-   * If you downloaded the 32-bit version,
+     * If you downloaded the 32-bit version,
        rename the folder to `jre1.8.0_221_x86`
        ![JRE 32-bit folder](images/efsa-catalogue-browser-installer-win-32bit-jre.png)
 5. Extract the contents of the zip file
