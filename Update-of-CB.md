@@ -42,8 +42,8 @@ already locally stored in the tool.
    `Java SE Runtime Environment 8u221`
    ![Oracle JRE 8u221 download](images/oracle-jre-8u221-download_Marked.png
      * Once you find it, download the appropriate version
-      * **32-bit** `jre-8u221-windows-i586.tar.gz`
-      * **64-bit** `jre-8u221-windows-x64.tar.gz`
+        * **32-bit** `jre-8u221-windows-i586.tar.gz`
+        * **64-bit** `jre-8u221-windows-x64.tar.gz`
 
      * Accept the license agreement
    ![Oracle JRE 8u221 download - Licenese Agreement](images/oracle-jre-8u221-download-license-lightbox_Marked.png)
@@ -55,8 +55,8 @@ already locally stored in the tool.
    ![JRE compressed file in CB folder](images/efsa-catalogue-browser-installer-win-64bit-jre-tar-gz_Marked.png)
      * Using a file extraction program (WinRAR, 7zip, etc.),
      * Extract the contents of the file you downloaded
-      * `jre-8u221-windows-i586.tar.gz` or
-      * `jre-8u221-windows-x64.tar.gz`
+        * `jre-8u221-windows-i586.tar.gz` or
+        * `jre-8u221-windows-x64.tar.gz`
      ![Extract tar.gz to folder](images/efsa-catalogue-browser-installer-win-64bit-jre-tar-gz-extract-here.png)
      * The extraction process will create a `.tar` file, then use the extraction program again on the `.tar` file
      and extract its contents
