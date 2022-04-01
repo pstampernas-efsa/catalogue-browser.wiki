@@ -24,12 +24,12 @@ already locally stored in the tool.
 ### Tool update
 
 1. Find the folder where the Catalogue Browser tool is currently installed (see [instructions](#find-your-Catalogue-Browser-installation-folder) below if you don’t know how) and in this folder
-  * Delete the `CatalogueBrowser.exe` file
-  * Delete the `jre1.8.0_221` or `jre1.8.0_221_x86` folder
-  * Copy and paste the `CatalogueBrowser.exe` file from the folder you unzipped
+    * Delete the `CatalogueBrowser.exe` file
+    * Delete the `jre1.8.0_221` or `jre1.8.0_221_x86` folder
+    * Copy and paste the `CatalogueBrowser.exe` file from the folder you unzipped
 2. Download the latest zip file, depending on whether you are using the 32-bit or 64-bit version (see [instructions](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) if you are unsure
-  * **[32-bit](/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-32bit.zip)**
-  * **[64-bit](/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-64bit.zip)**
+    * **[32-bit](/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-32bit.zip)**
+    * **[64-bit](/openefsa/catalogue-browser/releases/latest/download/EFSA-catalogues-browser-onlyapp-win-64bit.zip)**
 3. Extract the contents of the zip file
 4. Download the appropriate Java SE Runtime Environment 8u221 (JRE)
    based on your operating system (32-bit or 64bit
