@@ -4,7 +4,7 @@
 * [General Tips](General-Tips)
 * [Installation](Installation)
   * [External users](External-Users)
-    * **NEW!!** - [Update of CB installer to 1.2.10](Update-of-CB)
+    * **NEW!!** - [Update of CB installer](Update-of-CB)
   * [Internal users](Internal-Users)
 * [First Configuration](First-Configuration)
   * [Proxy Configuration](Proxy-Configuration)
