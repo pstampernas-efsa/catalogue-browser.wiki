@@ -35,12 +35,12 @@ already locally stored in the tool.
    based on your operating system (32-bit or 64bit
      * Open the [**Oracle create account**](https://profile.oracle.com/myprofile/account/create-account.jspx) webpage,
    to create an Oracle account and log in.
-   ![Create your Oracle Account](images/create-your-oracle-account.png
+   ![Create your Oracle Account](images/create-your-oracle-account.png)
      * Next, navigate to the
-   [Java SE 8 Archive Downloads (JDK 8u211 and later)](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html
+   [Java SE 8 Archive Downloads (JDK 8u211 and later)](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)
      * Search inside the page for the
    `Java SE Runtime Environment 8u221`
-   ![Oracle JRE 8u221 download](images/oracle-jre-8u221-download_Marked.png
+   ![Oracle JRE 8u221 download](images/oracle-jre-8u221-download_Marked.png)
      * Once you find it, download the appropriate version
         * **32-bit** `jre-8u221-windows-i586.tar.gz`
         * **64-bit** `jre-8u221-windows-x64.tar.gz`
